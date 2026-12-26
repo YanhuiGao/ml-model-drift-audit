@@ -73,7 +73,7 @@ This is a signal of **potential concept drift**. The scenario includes a new der
 
 ## Recommendation
 
-I would pause automated alerts while keeping advisor outreach available independently of model scores.
+**I recommend pausing automated alerts while maintaining advisor-led outreach.** Despite higher accuracy, recall fell to 51.38%, below the proposed 60% escalation threshold. Significant input drift and evidence of potential concept drift further reduced confidence in the model’s reliability. Before resuming automated alerts, I recommend validating the data pipeline and independently evaluating a retrained model. Ongoing monitoring should cover data quality, feature distributions, model performance and subgroup disparities, with predefined escalation thresholds and corrective actions.
 
 1. **Validate the data feed.** Reconcile login counts with source events and confirm that each feature was available at the alert date.
 2. **Test a revised model.** Compare the current rule with a retrained model on a later cohort. Measure subgroup recall, precision, calibration and advisor workload at candidate thresholds.
