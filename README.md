@@ -2,7 +2,7 @@
 
 # EarlyAlert model drift audit
 
-**The model missed 689 of the 1,417 students who did not return for a second year.** An advisor relying on the Fall 2025 alert list would have overlooked nearly half of the students the system aimed to reach.
+A college built EarlyAlert to help advisors identify first-year students at risk of not returning for a second year. In the Fall 2023 holdout sample, it flagged 89.72% of students who did not return. Two years later, **accuracy rose, yet the model missed 689 of 1,417 non-returners**. I investigated what had changed in the student data, the overall non-return rate and the relationship between risk factors and outcomes. The findings led me to recommend pausing automated alerts while the college checks the data and tests a revised model.
 
 I audited a first-year early warning model using 8,100 records from two simulated college cohorts. I kept the model and alert threshold fixed to see how well the original rule worked two years later. I then investigated changes in the input data and compared missed cases across student groups.
 
